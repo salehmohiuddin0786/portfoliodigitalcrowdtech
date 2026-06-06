@@ -24,3 +24,120 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.fas,
+.fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-style: normal;
+  line-height: 1;
+}
+
+.fa-phone-alt::before {
+  content: "☎";
+}
+
+.fa-envelope::before {
+  content: "✉";
+}
+
+.fa-arrow-right::before {
+  content: "→";
+}
+
+.fa-check-circle::before {
+  content: "✓";
+}
+
+.fa-angle-right::before {
+  content: "›";
+}
+
+.fa-star::before {
+  content: "★";
+}
+
+.fa-school::before {
+  content: "ERP";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-utensils::before {
+  content: "FD";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-truck::before {
+  content: "CMS";
+  font-size: 0.62em;
+  font-weight: 800;
+}
+
+.fa-globe::before {
+  content: "WEB";
+  font-size: 0.66em;
+  font-weight: 800;
+}
+
+.fa-shopping-cart::before {
+  content: "SHOP";
+  font-size: 0.56em;
+  font-weight: 800;
+}
+
+.fa-mobile-alt::before {
+  content: "APP";
+  font-size: 0.66em;
+  font-weight: 800;
+}
+
+.fa-chart-line::before,
+.fa-chart-simple::before,
+.fa-project-diagram::before {
+  content: "↗";
+}
+
+.fa-smile-wink::before {
+  content: "☺";
+}
+
+.fa-building::before {
+  content: "▣";
+}
+
+.fa-headset::before {
+  content: "24";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-code::before {
+  content: "</>";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-rocket::before {
+  content: "GO";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-linkedin::before {
+  content: "in";
+  font-weight: 800;
+}
+
+.fa-github::before {
+  content: "GH";
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.fa-twitter::before {
+  content: "X";
+  font-weight: 800;
+}
